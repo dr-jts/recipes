@@ -184,11 +184,11 @@ FILLING
  
 ## Shortbread
 
-* 1 cup salted or unsalted butter, room temperature (use European butter for richer cookies)
-* ⅔ cup granulated sugar (or try icing sugar?)
-* 1 ½ teaspoons vanilla
-* ½ teaspoon kosher salt (if not using salted butter)
-* 2 cups all purpose flour (270 grams)
+* 1 c salted or unsalted butter, room temperature (use European butter for richer cookies)
+* ⅔ c granulated sugar (or icing sugar?)
+* 1 ½ t vanilla
+* ½ t kosher salt (if not using salted butter)
+* 2 c all purpose flour (270 grams)
 * 1 tablespoon sugar (for sprinkling)
 
 **Options**
@@ -197,13 +197,13 @@ FILLING
 * zest of 2 oranges, 2 T orange juice, and few drops of orange oil
 * ground dried lavender
 
-1. Cream butter by hand
+1. Cream butter (use a mixer to make it easier)
 2. Add sugar and vanilla (and flavouring if used) and mix.  
-3. Add flour and salt and blend.  Mixture will be very dry
+3. Add flour and salt and blend.  
 4. Pat into a 9x9 pan lined with parchment paper (bottom only is fine)
 5. Bake at 350 for 35 min
-6. Remove from oven and cut into bars in pan.  Prick bars with fork. Sprinkle with sugar. Cool and remove bars
-7. Optional: partially dip into melted chocolate
+6. Remove from oven and cut into bars in pan (4x4).  Prick bars with fork. Sprinkle with sugar. Cool and remove bars
+7. OPTION: partially dip into melted chocolate
 
 ## Peanut Butter Granola Bars (Low-Chol)
 

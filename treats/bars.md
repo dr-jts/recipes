@@ -193,7 +193,7 @@ FILLING
 
 **Options**
 
-* chopped [candied orange peel](/recipes/treats/candy.md#candied-orange-peel)
+* chopped [candied orange peel](/recipes/treats/candy.html#candied-orange-peel)
 * dried cranberries
 * zest of 2 oranges, 2 T orange juice, and few drops of orange oil
 * chocolate chips

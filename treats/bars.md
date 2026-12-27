@@ -194,6 +194,7 @@ FILLING
 **Options**
 
 * chopped candied orange peel
+* dried cranberries
 * zest of 2 oranges, 2 T orange juice, and few drops of orange oil
 * ground dried lavender
 
@@ -203,7 +204,8 @@ FILLING
 4. Pat into a 9x9 pan lined with parchment paper (bottom only is fine)
 5. Bake at 350 for 35 min
 6. Remove from oven and cut into bars in pan (4x4).  Prick bars with fork. Sprinkle with sugar. Cool and remove bars
-7. OPTION: partially dip into melted chocolate
+7. OPTION: roll dougn into tube in wax paper, freeze 30 mins, slice into cookies.  Cook on baking sheet
+8. OPTION: partially dip into melted chocolate
 
 ## Peanut Butter Granola Bars (Low-Chol)
 
